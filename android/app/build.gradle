@@ -83,15 +83,15 @@ android {
         applicationId "com.ttrn"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode 4
+        versionName "1.0.1"
     }
     signingConfigs {
     release {
-        storeFile file('my-release-key.keystore')
-        storePassword '123456'
-        keyAlias 'my-key-alias'
-        keyPassword '123456'
+        storeFile file('upload-key.jks')
+        storePassword 'Exilance@123'
+        keyAlias 'upload'
+        keyPassword 'Exilance@123'
     }
 }
     buildTypes {

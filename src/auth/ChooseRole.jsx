@@ -452,7 +452,7 @@ import {
   Animated, 
   Dimensions,
   SafeAreaView,
-  StatusBar
+  StatusBar,
 } from "react-native";
 import Ionicons from "react-native-vector-icons/Ionicons";
 
@@ -882,3 +882,5 @@ const styles = StyleSheet.create({
     opacity: 0.6,
   },
 });
+
+
